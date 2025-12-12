@@ -15,7 +15,7 @@ function MovieDetail() {
   //trailerKey: 예고편의 ID를 저장하는 변수
   const [trailerKey, setTrailerKey] = useState(null);
 
-
+ 
   //useEffect: 이 컴포넌트가 처음 나타날 때 실행(URL의 아이디가 바뀌면 다시 실행)
   useEffect(() => {
     //fetchMovieDetail: /movie/:id 호출 → 결과를 movie에 저장
@@ -64,7 +64,7 @@ function MovieDetail() {
 
   //아직 setMovie가 안불렸을 때: movie가 null(이 때는 상세정보가 없으므로 임시 문구만 보여줌)
   //API 응답 오고 setMovie 호출되면 다시 렌더링되면서 아래 JSX가 보이게 됨
-  if (!movie) return <p>불러오는 중...</p>;
+  if (!movie) return <p>불러오는 중....</p>;
 
   return (
     <div className="detail-container">
