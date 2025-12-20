@@ -263,6 +263,12 @@ function App() {
     setEndYear("");
     setRating(0);
     setIsFiltered(false);
+    setIsSearched(false);
+
+    setMovies([]);
+    setPage(1);
+    setHasMore(true);
+    setLoading(false);
   }
 
 
