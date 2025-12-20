@@ -1,7 +1,7 @@
 /* 전체 레이아웃 */
 body {
   background-color: #2c1b10;
-  font-family: "Montserrat", "Pretendard", sans-serif;
+  /*font-family: "Montserrat", "Pretendard", sans-serif;*/
   font-weight: 400;
   color: #fff3da;
 }
@@ -409,9 +409,13 @@ ul {
     display: none;
   }
 
+  .movie-list {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
 
   .movie-list img {
-    height: 220px;
+    height: 280px;
   }
 }
 
